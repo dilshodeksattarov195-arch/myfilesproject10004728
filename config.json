@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "productsalculate",
+        "uuid": 24467400,
+        "checksum": "l26u5b"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
